@@ -1,0 +1,28 @@
+{
+  "title": "Analysis code for drought and heat stress responses in maize tissue microbiomes",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Ahmed, Reda"
+    }
+  ],
+  "description": "R scripts and targets pipeline for the maize tissue microbiome study: ASV processing, tissue-specific DESeq2 Wald differential abundance, single-kingdom and cross-kingdom networks, iCAMP assembly processes, FUNGuild guild assignment, PICRUSt2 prediction, Mantel and Procrustes tests, structural equation models and plant physiology analyses.",
+  "license": "MIT",
+  "keywords": [
+    "maize",
+    "microbiome",
+    "drought",
+    "heat stress",
+    "targets",
+    "DESeq2",
+    "iCAMP"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1574137",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ]
+}

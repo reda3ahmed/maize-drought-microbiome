@@ -1,0 +1,41 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rhistory
+*.RData
+
+# renv local library and caches (keep renv.lock, activate.R, settings.json)
+renv/library/
+renv/staging/
+renv/sandbox/
+renv/python/
+renv/local/
+
+# targets cache and intermediate objects
+_targets/
+
+# Unpublished or regenerable data and results
+data/
+output/
+manuscript/
+
+# Generated logs and status dumps
+*.log
+renv_status.txt
+
+# Large local archives and third-party source bundles
+*.zip
+*.tar.gz
+*.7z
+
+# SRA upload material and private keys
+SRA_upload_*/
+aspera.openssh
+*.asp-meta
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp

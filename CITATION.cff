@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Analysis code for drought and heat stress responses in maize tissue microbiomes"
+authors:
+  - family-names: Ahmed
+    given-names: Reda
+version: 1.0.0
+date-released: 2026-12-07
+repository-code: "https://github.com/reda3ahmed/maize-drought-microbiome"
+license: MIT
+keywords:
+  - maize
+  - microbiome
+  - drought
+  - heat stress
+  - targets
+  - DESeq2
+  - iCAMP
+identifiers:
+  - type: url
+    value: "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1574137"
+    description: "NCBI BioProject for the raw sequencing reads"
